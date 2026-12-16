@@ -8,10 +8,8 @@ A [pi](https://pi.dev) extension that quits pi with `/exit` or by typing `exit` 
 ## Install
 
 ```bash
-pi install git:git@gitlab.se-uhd.de:se-uhd/projects/pi-exit
+pi install git:github.com/sbaltes/pi-exit
 ```
-
-The source uses SSH, because the GitLab server refuses the TLS handshake of the LibreSSL in macOS, which git uses for HTTPS.
 
 ## Bundle it in another pi package
 
@@ -20,7 +18,7 @@ A pi package can load pi-exit for its users. Add pi-exit to `dependencies`, pinn
 ```json
 {
   "dependencies": {
-    "pi-exit": "git+ssh://git@gitlab.se-uhd.de/se-uhd/projects/pi-exit.git#<commit>"
+    "pi-exit": "github:sbaltes/pi-exit#<commit>"
   },
   "pi": {
     "extensions": ["./index.ts", "./node_modules/pi-exit/extensions/exit.ts"]

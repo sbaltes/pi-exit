@@ -1,14 +1,11 @@
 {
   "name": "pi-exit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Quit pi with /exit or by typing exit",
   "type": "module",
   "keywords": ["pi-package"],
   "license": "MIT",
   "pi": {
     "extensions": ["./extensions/exit.ts"]
-  },
-  "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
   }
 }
